@@ -24,7 +24,6 @@ data.json
 # not relevant
 manifest.json
 pnpm-lock.yaml
-README.md
 styles.css
 tsconfig.json
 version-bump.mjs
